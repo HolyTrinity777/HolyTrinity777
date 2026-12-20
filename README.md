@@ -73,8 +73,16 @@ memory. Mythos is a domain arm.
   an Aeon instrument/metrology layer for seeded simulation,
   calibration, validation, sensitivity and reliability. Runnable MIT
   open-source code; verification now is by running the code, its tests
-  and CI. Behind an API key when deployed. A bridge calibrating Aeon against the Paris
-  engine is future design, not built yet.
+  and CI. Behind an API key when deployed. Realistic S-N detail
+  categories per EN 1993-1-9: pipeline_A welded girth weld category 71,
+  bridge_B rebar category 71 labelled rebar (concrete crack separate),
+  machine_C smooth machined unwelded rotor category 125. Offline
+  Aeon-Paris bridge diagnostic: Aeon is a different dimension by
+  design, bridge mismatch expected, surrogate claim rejected, engines
+  complementary not interchangeable. Remaining-life distribution
+  (median + 10/90 percentiles per target) and safety-margin curve
+  (p_exceed vs force with horizon axis, p=0.0 in current regime,
+  collapse never faked) implemented and tested.
 
 ## Separate domain — goal-free multi-agent emergence, live measured
 
