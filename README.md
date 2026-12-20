@@ -61,16 +61,18 @@ memory. Mythos is a domain arm.
   — earlier Sovereign Runtime evidence, v0.1, superseded by v0.2 above.
   Retained for record.
 
-## Domain arm — structural simulation, live measured
+## Domain arm — structural simulation, previously live measured, currently suspended
 
 - [Mythos_7777](https://github.com/HolyTrinity777/Mythos_7777) —
-  Mythos-Zero structural simulation API (Flask, Monte Carlo), live
-  measured, two engines by design: a Paris/S-N/Miner asset layer for
+  Mythos-Zero structural simulation API (Flask, Monte Carlo),
+  previously live measured, currently suspended / not redeployed,
+  two engines by design: a Paris/S-N/Miner asset layer for
   named targets (`pipeline_A`, `bridge_B`, `machine_C`), including
   resilience / safety-margin testing by collapse-threshold search, and
   an Aeon instrument/metrology layer for seeded simulation,
-  calibration, validation, sensitivity and reliability. Runnable, MIT,
-  behind an API key. A bridge calibrating Aeon against the Paris
+  calibration, validation, sensitivity and reliability. Runnable MIT
+  open-source code; verification now is by running the code, its tests
+  and CI. Behind an API key when deployed. A bridge calibrating Aeon against the Paris
   engine is future design, not built yet.
 
 ## Separate domain — goal-free multi-agent emergence, live measured
