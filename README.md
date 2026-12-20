@@ -82,7 +82,11 @@ memory. Mythos is a domain arm.
   complementary not interchangeable. Remaining-life distribution
   (median + 10/90 percentiles per target) and safety-margin curve
   (p_exceed vs force with horizon axis, p=0.0 in current regime,
-  collapse never faked) implemented and tested.
+  collapse never faked) implemented and tested. C3 production merged: Docker
+  CI verified (health/version 200, no-key simulate 401), auth scopes
+  with hashed keys, rate limiting, /v1 versioning, Render
+  redeploy-ready. Originally live, currently suspended; no
+  currently-live claim until redeploy verified.
 
 ## Separate domain — goal-free multi-agent emergence, live measured
 
