@@ -17,14 +17,24 @@ three views of one private core: gate, swarm, survival. b-yoihen is its
 memory. Mythos is a domain arm.
 
 - [b-yoihen](https://github.com/HolyTrinity777/b-yoihen) — memory, live:
-  Alive DVD brain-memory diary, executed live on iPhone in a-Shell,
-  offline, without a GPU, in Imphal — DVD-alone mode, no GGUF loaded,
-  human in loop as mouth; see
-  [LIVE_EXECUTION.md](https://github.com/HolyTrinity777/b-yoihen/blob/main/LIVE_EXECUTION.md)
-  for the live logs (V22 live clicks executed true; V24 live expansion
-  282,717 → 412,972 lines, queue_after 0, clean 0 pollution). Locked V25
-  archive: 500,002 lines (348,722 four-field + 151,280 hit lines),
-  1,147,108,255 raw bytes / 19,785,162 gz bytes, raw SHA-256
+  b.yoihen is a brain-memory diary system and the host. It can use a
+  `.gguf` mouth inside the host system, via a llama.cpp runner — unlike
+  Ollama, where the runner is the host and the GGUF is the brain, here
+  the diary system is the host and the GGUF is only the mouth; the GGUF
+  lives inside the host system, not inside the b.yoihen file. The design
+  is personal data sovereignty: your memory stays on your machine,
+  offline, under your control. The concept is Alive DVD — a mouth
+  inside the diary, a persistent brain-memory diary, and a governed path
+  from experience to the next useful decision:
+  Observe → record evidence → retrieve relevant experience → Propose →
+  authorize → act → evaluate → Retain a verified result, correct it, or
+  roll back. Not just browser clicks. Not just a fixed checkpoint. Not a
+  claim that a compressed file executes itself. Executed live on iPhone
+  in a-Shell, offline, without a GPU, in Imphal — DVD-alone mode, no
+  GGUF loaded, human in loop as mouth; see
+  [LIVE_EXECUTION.md](https://github.com/HolyTrinity777/b-yoihen/blob/main/LIVE_EXECUTION.md).
+  Locked V25 archive: 500,002 lines (348,722 four-field + 151,280 hit
+  lines), 1,147,108,255 raw bytes / 19,785,162 gz bytes, raw SHA-256
   `aeaf109f5706849b6ec01b975f15ec9bdbb90fa046205ade2afe6898fb35b0c1`,
   gz SHA-256
   `26a4787739570e52879e0f9985bb1bc2601daa61df612ca1b08f2682860b9c07`;
