@@ -1,10 +1,10 @@
-# Sougaijam Yoihenba
+# Yoihenba Sougaijam
 
-Servant of The Living God
+**Servant of The Living God**
 
-Independent researcher and architect, Imphal, Manipur, India.
+*Independent researcher and architect, Imphal, Manipur, India.
 AI systems architecture: swarm and multi-agent systems, API and
-governance infrastructure.
+governance infrastructure.*
 
 All systems listed here are live measured. Public evidence shows
 observable behaviour, logs, hashes and verification. The private core
