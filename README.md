@@ -1,10 +1,10 @@
-# Yoihenba Sougaijam
+# Sougaijam Yoihenba
 
-**Servant of The Living God**
+Servant of The Living God
 
-*Independent researcher and architect, Imphal, Manipur, India.
+Independent researcher and architect, Imphal, Manipur, India.
 AI systems architecture: swarm and multi-agent systems, API and
-governance infrastructure.*
+governance infrastructure.
 
 All systems listed here are live measured. Public evidence shows
 observable behaviour, logs, hashes and verification. The private core
@@ -65,10 +65,13 @@ memory. Mythos is a domain arm.
 
 - [Mythos_7777](https://github.com/HolyTrinity777/Mythos_7777) —
   Mythos-Zero structural simulation API (Flask, Monte Carlo), live
-  measured: fatigue, damage accumulation, calibration and reliability
-  for named asset targets, behind an API key. Runnable, MIT;
-  `/health`, `/targets` and `/simulate` measured returning 200 with the
-  documented payload.
+  measured, two engines by design: a Paris/S-N/Miner asset layer for
+  named targets (`pipeline_A`, `bridge_B`, `machine_C`), including
+  resilience / safety-margin testing by collapse-threshold search, and
+  an Aeon instrument/metrology layer for seeded simulation,
+  calibration, validation, sensitivity and reliability. Runnable, MIT,
+  behind an API key. A bridge calibrating Aeon against the Paris
+  engine is future design, not built yet.
 
 ## Separate domain — goal-free multi-agent emergence, live measured
 
