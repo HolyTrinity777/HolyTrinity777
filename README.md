@@ -6,7 +6,8 @@ Independent researcher and architect, Imphal, Manipur, India.
 AI systems architecture: swarm and multi-agent systems, API and
 governance infrastructure.
 
-All systems listed here are live measured. Public evidence shows
+All systems listed here are live measured, except Mythos_7777,
+previously live measured and currently suspended. Public evidence shows
 observable behaviour, logs, hashes and verification. The private core
 is not disclosed in these repositories.
 
@@ -91,7 +92,8 @@ memory. Mythos is a domain arm.
 
 ## Claims discipline
 
-All systems listed are live measured. Public evidence shows observable
+All systems listed are live measured, except Mythos_7777, previously
+live measured and currently suspended. Public evidence shows observable
 behaviour, logs, hashes and verification. The private core is not
 disclosed. Separate domains are kept separate. Vision is labelled vision.
 
